@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
 :root {
   --gradient: linear-gradient(
     180deg,
@@ -8,10 +11,15 @@
   --grey: #b1bacb;
   --grey-border: rgba(210, 210, 210, 0.75);
   --grey-light: #eeeeee;
-  --grey-dark: $405175;
+  --grey-dark: #405175;
   --blue: #2d70fd;
   --green: #00d8a7;
   --white: #ffffff;
+}
+
+/* GLOBAL FONT */
+* {
+  font-family: 'Poppins', sans-serif;
 }
 
 body {
@@ -34,6 +42,7 @@ body {
   position: absolute;
   right: 0.5rem;
   bottom: 0.5rem;
+  font-weight: 500;
 }
 
 h1,
@@ -47,7 +56,6 @@ p {
 }
 
 /* Todo Container */
-
 .todo {
   display: flex;
   flex-direction: column;
@@ -66,6 +74,7 @@ h2 {
   height: 3rem;
   color: var(--dark);
   text-align: center;
+  font-weight: 600;
 }
 
 .input {
@@ -79,6 +88,7 @@ h2 {
   border-radius: 0.5rem;
   padding: 1.25rem;
   font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
 }
 
 input[type="text"]::placeholder {
@@ -121,13 +131,11 @@ li {
 
 input[type="checkbox"] {
   appearance: none;
-  -webkit-appearance: none;
-  -moz-appearance: none;
   cursor: pointer;
 }
 
 input[type="checkbox"]::before {
-  content: "\2713";
+  content: "✓";
   display: inline-block;
   width: 2rem;
   height: 2rem;
@@ -142,7 +150,6 @@ input[type="checkbox"]:checked::before {
   color: var(--white);
   background-color: var(--green);
   border: 0.06rem solid var(--green);
-  border-radius: 50%;
 }
 
 .counter {
@@ -165,6 +172,7 @@ input[type="checkbox"]:checked::before {
   background-color: transparent;
   color: var(--grey);
   font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
 }
 
 .footer {
@@ -186,7 +194,7 @@ input[type="checkbox"]:checked::before {
 
 .author {
   color: var(--blue);
-  font-weight: bold;
+  font-weight: 600;
 }
 
 .scroll {
